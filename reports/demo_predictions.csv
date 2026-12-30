@@ -1,0 +1,7 @@
+review,base (no training),Full FT,LoRA 16-bit,QLoRA NF4
+"An absolute masterpiece, I was smiling the whole time.",positive (97.6%),positive (99.5%),positive (99.5%),positive (99.7%)
+Two hours of my life I will never get back.,positive (57.7%),negative (99.8%),negative (98.9%),negative (97.4%)
+The acting was fine but the story went nowhere.,positive (67.9%),negative (99.7%),negative (98.9%),negative (99.4%)
+"Not bad at all, actually one of the better films this year.",positive (95.5%),positive (99.0%),positive (97.1%),positive (98.9%)
+"I wanted to love it, but it was painfully slow.",positive (70.6%),negative (99.9%),negative (99.6%),negative (99.6%)
+The visuals were stunning and the ending made me cry.,positive (97.1%),positive (99.3%),positive (98.8%),positive (99.1%)

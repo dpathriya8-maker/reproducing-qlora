@@ -1,0 +1,4 @@
+method,peak_vram_gb,train_seconds,trainable_pct,eval_loss,eval_acc
+Full FT,6.831,116.9,100.0,0.1249,0.9225
+LoRA 16-bit,2.16,77.0,2.344,0.107,0.9225
+QLoRA NF4,2.116,104.0,4.073,0.1032,0.915
