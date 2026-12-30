@@ -10,6 +10,10 @@ Compares three ways to fine-tune a language model: full fine-tuning, LoRA and QL
 
 ![Memory, time and accuracy for the three methods](reports/bars.png)
 
+## The project on one page
+
+<a href="docs/poster.png"><img src="docs/poster.png" width="480" alt="Poster: the problem, what I built and the result. LoRA and QLoRA use about 69% less GPU memory than full training"></a>
+
 ## The idea
 
 Fine-tuning changes every number in a model, which needs a lot of GPU memory.
