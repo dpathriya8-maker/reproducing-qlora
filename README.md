@@ -1,3 +1,5 @@
+![GPU memory used by full fine-tuning, LoRA and QLoRA](docs/cover.png)
+
 # Reproducing QLoRA on a Small Model
 
 Compares three ways to fine-tune a language model: full fine-tuning, LoRA and QLoRA. Course project for CHL7201, IIT Delhi.
